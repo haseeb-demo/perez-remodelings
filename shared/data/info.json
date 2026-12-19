@@ -1,0 +1,71 @@
+{
+  "longitude": -119.6396585,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/Perez+Remodelings/data=!4m7!3m6!1s0x80945e0455555555:0x154318b6c9e51d0e!8m2!3d36.84245!4d-119.6396585!16s%2Fg%2F11b7k18hmw!19sChIJVVVVVQRelIARDh3lybYYQxU?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "1532095471586450702",
+  "title": "Perez Remodelings",
+  "categories": [
+    "Handyman/Handywoman/Handyperson",
+    "Carpet installer",
+    "Dry wall contractor",
+    "Service establishment",
+    "Interior designer",
+    "Painting",
+    "Roofing contractor",
+    "Tile contractor",
+    "Window installation service",
+    "Wood floor installation service"
+  ],
+  "category": "Handyman/Handywoman/Handyperson",
+  "address": "",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 367-9394",
+  "plus_code": "",
+  "review_count": 0,
+  "review_rating": 0,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 36.84245,
+  "longtitude": -119.6396585,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgiQyLE9gSuLiqVlSoa1rfZS6RfKBEEwzlbHjwb_H9mblAdesf2BZiTxl_uYg9UvUj8a0xWf54ku1Ijnbx9tM_baQ9F4iEewFLRGFlHA4SYG6lcAQ9EJ5zz4cXCd2MPt9Mp4RAQ=w408-h725-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945e0455555555:0x154318b6c9e51d0e",
+  "street_view_url": "",
+  "place_id": "ChIJVVVVVQRelIARDh3lybYYQxU",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "102067329587634410519",
+    "name": "Perez Remodelings (Owner)",
+    "link": "https://www.google.com/maps/contrib/102067329587634410519"
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "",
+    "city": "",
+    "postal_code": "",
+    "state": "",
+    "country": ""
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [],
+  "user_reviews_extended": null,
+  "emails": null
+}
